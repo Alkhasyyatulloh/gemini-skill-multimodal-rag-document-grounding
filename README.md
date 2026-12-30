@@ -1,5 +1,9 @@
 # Multimodal Rag Document Grounding Skill for Gemini
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A multimodal RAG document grounding skill for Gemini that grounds RAG answers in document pages, tables, and figures with visual citations.
 
 This multimodal RAG document grounding is for creators and builders who use Gemini and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable multimodal RAG document grounding workflow instead of improvising each time.
